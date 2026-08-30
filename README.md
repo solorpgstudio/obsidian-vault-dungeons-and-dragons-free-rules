@@ -26,3 +26,12 @@ Then open the cloned folder as a vault in Obsidian.
 - Use Obsidian's search to quickly find a rule, spell, item, or creature.
 
 You can edit, link, and organize the notes like any other Obsidian vault.
+
+## Follow Solo RPG Studio
+
+- [Website](https://www.solorpgstudio.com/)
+- [Substack](https://substack.solorpgstudio.com/)
+- [X](https://x.com/solorpgstudio)
+- [Bluesky](https://bsky.app/profile/solorpgstudio.com)
+- [Reddit](https://www.reddit.com/user/solorpgstudio/)
+- [RSS feed](https://www.solorpgstudio.com/rss.xml)
