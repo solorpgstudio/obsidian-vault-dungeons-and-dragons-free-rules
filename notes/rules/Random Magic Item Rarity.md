@@ -1,0 +1,17 @@
+---
+Name: Random Magic Item Rarity
+Source: DMG 2024
+source long: "Dungeon Master's Guide 2024"
+base: rules
+---
+When a treasure contains a magic item, the DM can choose an appropriate rarity or roll randomly based on the characters' level.
+
+See also [[Treasure]], [[notes/rules/Magic Items]], [[Magic Item Rarity]], and [[Awarding Magic Items]].
+
+| Levels 1-4 | Levels 5-10 | Levels 11-16 | Levels 17-20 | Item's Rarity |
+|---|---|---|---|---|
+| 01-54 | 01-30 | 01-11 | - | Common |
+| 55-91 | 31-81 | 12-34 | - | Uncommon |
+| 92-00 | 82-98 | 35-70 | 01-20 | Rare |
+| - | 99-00 | 71-93 | 21-64 | Very Rare |
+| - | - | 94-00 | 65-00 | Legendary |

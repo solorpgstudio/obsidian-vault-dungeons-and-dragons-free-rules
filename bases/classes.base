@@ -1,0 +1,44 @@
+filters:
+  and:
+    - file.folder == "notes/classes"
+    - base == "classes"
+views:
+  - type: table
+    name: Table View
+    groupBy:
+      property: Class
+      direction: ASC
+    order:
+      - file.name
+      - Primary Ability
+      - Hit Point Die
+      - Weapon Profeciencies
+      - Armor Training
+      - Source
+      - source long
+    sort:
+      - property: title
+        direction: ASC
+    columnSize:
+      file.name: 176
+      note.Primary Ability: 147
+      note.Hit Point Die: 130
+      note.Weapon Profeciencies: 187
+    image: note.Cover
+  - type: cards
+    name: Card View
+    groupBy:
+      property: Class
+      direction: ASC
+    order:
+      - file.name
+      - Source
+      - source long
+    sort:
+      - property: title
+        direction: ASC
+    image: note.Cover
+    imageAspectRatio: 2.5
+    cardSize: 160
+  - type: table
+    name: View

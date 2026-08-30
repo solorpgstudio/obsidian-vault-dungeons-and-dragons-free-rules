@@ -1,0 +1,42 @@
+{
+  "formulaStyle": "button",
+  "formulaColors": {
+    "light": {
+      "text": "",
+      "background": "",
+      "border": ""
+    },
+    "dark": {
+      "text": "",
+      "background": "",
+      "border": ""
+    }
+  },
+  "toastColors": {
+    "light": {
+      "text": "",
+      "background": ""
+    },
+    "dark": {
+      "text": "",
+      "background": ""
+    }
+  },
+  "enabledDiceButtons": {
+    "d4": true,
+    "d6": true,
+    "d8": true,
+    "d10": true,
+    "d12": true,
+    "d20": true,
+    "d100": true
+  },
+  "customFormulaDice": [],
+  "customNarrativeDice": [],
+  "showRollToasts": false,
+  "toastPlacement": "top-right",
+  "historyLimit": 10,
+  "showAdvantageButtons": true,
+  "allowAdvantageStacking": false,
+  "showOperatorButtons": true
+}

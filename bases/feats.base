@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.folder == "notes/feats"
+    - base == "feats"
+views:
+  - type: table
+    name: All Feats
+    groupBy:
+      property: source long
+      direction: ASC
+    order:
+      - file.name
+      - Name
+      - type
+      - prerequisite
+      - source
+      - source long
+    sort:
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 220
+      note.prerequisite: 260

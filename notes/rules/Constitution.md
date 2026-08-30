@@ -1,0 +1,7 @@
+---
+Name: Constitution
+Source: PHB 2024
+source long: "Player's Handbook 2024"
+base: rules
+---
+[[Constitution]] measures health and stamina.

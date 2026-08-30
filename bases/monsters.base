@@ -1,0 +1,97 @@
+filters:
+  and:
+    - base == "monsters"
+    - file.folder == "notes/monsters"
+views:
+  - type: table
+    name: All Monsters
+    groupBy:
+      property: source long
+      direction: ASC
+    order:
+      - file.name
+      - CR
+      - XP
+      - AC
+      - HP
+      - Initiative
+      - Type
+    sort:
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 178
+      note.XP: 80
+      note.Initiative: 120
+      note.Type: 170
+  - type: cards
+    name: All Monsters Card
+    order:
+      - file.name
+      - CR
+    sort: []
+    image: note.Cover
+    cardSize: 230
+    imageAspectRatio: 1
+  - type: table
+    name: All Animals
+    filters:
+      and:
+        - Group == ["Animals"]
+    order:
+      - file.name
+      - CR
+      - XP
+      - AC
+      - HP
+      - Initiative
+      - Actions
+      - Bonus Actions
+      - Group
+      - Type
+    sort:
+      - property: CR
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 178
+      note.Initiative: 120
+      note.Actions: 465
+      note.Bonus Actions: 360
+      note.Group: 160
+      note.Type: 170
+  - type: table
+    name: Heroes of the Borderlands
+    filters:
+      and:
+        - Adventures.contains("Heroes of the Borderlands")
+    order:
+      - file.name
+      - CR
+      - XP
+      - Initiative
+      - AC
+      - HP
+      - Actions
+      - Bonus Actions
+      - Reactions
+  - type: table
+    name: Phandelver and Below - The Shattered Obelisk
+    filters:
+      and:
+        - 'Adventures.contains("Phandelver and Below: The Shattered Obelisk")'
+    order:
+      - file.name
+      - CR
+      - XP
+      - Initiative
+      - AC
+      - HP
+      - Actions
+      - Bonus Actions
+      - Reactions
+    columnSize:
+      file.name: 269
+      note.XP: 80
+      note.Initiative: 120

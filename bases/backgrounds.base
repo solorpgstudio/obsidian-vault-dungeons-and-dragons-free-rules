@@ -1,0 +1,24 @@
+filters:
+  and:
+    - file.folder == "notes/backgrounds"
+    - base == "backgrounds"
+views:
+  - type: table
+    name: All Backgrounds
+    groupBy:
+      property: source long
+      direction: ASC
+    order:
+      - file.name
+      - name
+      - ability score
+      - feat
+      - source
+      - source long
+    sort:
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 220
+      note.ability score: 220
+      note.feat: 220

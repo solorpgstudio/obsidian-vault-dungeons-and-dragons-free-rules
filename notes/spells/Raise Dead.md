@@ -1,0 +1,68 @@
+---
+Name: Raise Dead
+Level: 5
+Duration:
+  - Instantaneous
+Casting Time:
+  - 1 hour
+Concentration: false
+School:
+  - Necromancy
+Range: "Touch"
+Area:
+Area Shape:
+Dice:
+Save:
+Components:
+  - Verbal
+  - Somatic
+  - Material
+Material: a diamond worth 500+ GP, which the spell consumes
+Material Cost:
+Damage Type:
+Effect:
+Source: PHB 2024
+source long: "Player's Handbook 2024"
+Source Page: 
+Class Availability:
+  - Bard
+  - Cleric
+  - Paladin
+Spell Tags:
+  - spell_necromancy.jpg
+base: spells
+---
+
+
+## Description
+
+With a touch, you revive a [[Dead]] [[Creature]] if it has been dead no longer than 10 days and it wasn’t Undead when it died.
+
+The creature returns to life with 1 Hit Point. This spell also neutralizes any poisons that affected the creature at the time of death.
+
+This spell closes all mortal wounds, but it doesn’t restore missing body parts. If the creature is lacking body parts or organs integral for its survival—its head, for instance—the spell automatically fails.
+
+Coming back from the dead is an ordeal. The [[Target]] takes a −4 penalty to [[D20 Test|D20 Tests]]. Every time the target finishes a [[Long Rest]], the penalty is reduced by 1 until it becomes 0.
+
+## Spell Properties
+
+| Property | Value |
+| --- | --- |
+| Level | 5 |
+| Duration | Instantaneous |
+| Casting Time | 1 hour |
+| Concentration | false |
+| School | Necromancy |
+| Range | "Touch" |
+| Area | - |
+| Area Shape | - |
+| Dice | - |
+| Save | - |
+| Components | Verbal, Somatic, Material |
+| Material | a diamond worth 500+ GP, which the spell consumes |
+| Material Cost | - |
+| Damage Type | - |
+| Effect | - |
+| Source | PHB 2024 |
+| Source Page | - |
+| Class Availability | Bard, Cleric, Paladin |

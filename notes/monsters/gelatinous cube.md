@@ -1,0 +1,128 @@
+---
+Name: Gelatinous Cube
+CR: 2
+XP: 450
+AC: 6
+HP: 63
+Initiative: "-4 (6)"
+STR_Mod: 2
+STR_Save: 2
+DEX_Mod: -4
+DEX_Save: -4
+CON_Mod: 5
+CON_Save: 5
+INT_Mod: -5
+INT_Save: -5
+WIS_Mod: -2
+WIS_Save: -2
+CHA_Mod: -5
+CHA_Save: -5
+Type: Ooze
+Group:
+Size: Large
+Languages: None
+Senses: Blindsight 60 ft.; Passive Perception 8
+Speed: 15 feet
+Fly:
+Swim:
+Climb:
+Alignment: Unaligned
+Habitat: Underdark
+Treasure: Any
+Gear:
+Resistance:
+Immunities: Acid; Blinded, Charmed, Deafened, Exhaustion, Frightened, Prone
+Vulnerability:
+Adventures:
+Source: MM 2025
+source long: "Monster Manual 2025"
+Source Page:
+base: monsters
+---
+
+*Dungeon-Scouring Block of Ooze*
+
+Quivering masses of acidic goo, gelatinous cubes wobble through narrow caverns and dungeons, engulfing anything in their paths. These Oozes are naturally transparent, making them difficult to see while they're stationary.
+
+Undigested detritus sometimes floats within a gelatinous cube, hinting at its past meals.
+
+## Description
+
+Large Ooze, Unaligned
+
+## Statistics
+
+| Stat | Value |
+|---|---|
+| AC | 6 |
+| Initiative | -4 (6) |
+| HP | 63 (6d10 + 30) |
+| Speed | 15 ft. |
+| CR | 2 (XP 450; PB +2) |
+
+| Ability | Score | Mod | Save |
+|---|---:|---:|---:|
+| STR | 14 | +2 | +2 |
+| DEX | 3 | -4 | -4 |
+| CON | 20 | +5 | +5 |
+| INT | 1 | -5 | -5 |
+| WIS | 6 | -2 | -2 |
+| CHA | 1 | -5 | -5 |
+
+- Immunities: Acid; Blinded, Charmed, Deafened, Exhaustion, Frightened, Prone
+- Senses: Blindsight 60 ft.; Passive Perception 8
+- Languages: None
+
+## Debris
+
+| 1d6 | Floating in the Gelatinous Cube Is A... |
+|---|---|
+| 1 | Chest or recently trapped mimic. |
+| 2 | Collection of bubbles or rocks resembling eyes. |
+| 3 | Key to a nearby door or coffer. |
+| 4 | Remarkable weapon in need of repair. |
+| 5 | Skeleton belonging to a famous adventurer. |
+| 6 | Tablet bearing a mysterious message. |
+
+## Actions
+
+**Pseudopod.** Melee Attack Roll: +4, reach 5 ft. Hit: 12 (3d6 + 2) Acid damage.
+
+**Engulf.** The cube moves up to its Speed without provoking Opportunity Attacks. The cube can move through the spaces of Large or smaller creatures if it has room inside itself to contain them (see the Ooze Cube trait). Dexterity Saving Throw: DC 12, each creature whose space the cube enters for the first time during this move. Failure: 10 (3d6) Acid damage, and the target is engulfed. An engulfed target is suffocating, can't cast spells with a Verbal component, has the Restrained condition, and takes 10 (3d6) Acid damage at the start of each of the cube's turns. When the cube moves, the engulfed target moves with it. An engulfed target can try to escape by taking an action to make a DC 12 Strength (Athletics) check. On a successful check, the target escapes and enters the nearest unoccupied space. Success: Half damage, and the target moves to an unoccupied space within 5 feet of the cube. If there is no unoccupied space, the target fails the save instead.
+
+## Bonus Actions
+
+
+## Reactions
+
+
+## Legendary Actions
+
+
+## Traits
+
+**Ooze Cube.** The cube fills its entire space and is transparent. Other creatures can enter that space, but a creature that does so is subjected to the cube's Engulf and has Disadvantage on the saving throw.
+
+Creatures inside the cube have Total Cover, and the cube can hold one Large creature or up to four Medium or Small creatures inside itself at a time.
+
+As an action, a creature within 5 feet of the cube can pull a creature or an object out of the cube by succeeding on a DC 12 Strength (Athletics) check, and the puller takes 10 (3d6) Acid damage.
+
+**Transparent.** Even when the cube is in plain sight, a creature must succeed on a DC 15 Wisdom (Perception) check to notice the cube if the creature hasn't witnessed the cube move or otherwise act.
+
+## Monster Details
+
+| Field | Value |
+|---|---|
+| Name | Gelatinous Cube |
+| CR | 2 |
+| XP | 450 |
+| AC | 6 |
+| HP | 63 |
+| Type | Ooze |
+| Group |  |
+| Size | Large |
+| Habitat | Underdark |
+| Resistance |  |
+| Immunities | Acid; Blinded, Charmed, Deafened, Exhaustion, Frightened, Prone |
+| Vulnerability |  |
+| Source | MM 2025 |

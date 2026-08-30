@@ -1,0 +1,22 @@
+filters:
+  and:
+    - file.folder == "notes/magic items"
+    - base == "magic items"
+views:
+  - type: table
+    name: Table
+    groupBy:
+      property: source long
+      direction: ASC
+    order:
+      - file.name
+      - Item Type
+      - Rarity
+      - Attunement
+      - Source
+      - source long
+    sort:
+      - property: Rarity
+        direction: DESC
+    columnSize:
+      note.Description: 392

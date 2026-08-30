@@ -1,0 +1,22 @@
+filters:
+  and:
+    - file.folder == "notes/equipment"
+    - base == "equipments"
+views:
+  - type: table
+    name: All Equipment
+    groupBy:
+      property: source long
+      direction: ASC
+    order:
+      - file.name
+      - name
+      - source
+      - source long
+      - cost
+    sort:
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 220
+      note.cost: 120

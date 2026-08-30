@@ -1,0 +1,15 @@
+{
+  "promptDelete": false,
+  "livePreview": false,
+  "propertiesInDocument": "visible",
+  "foldHeading": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "notes",
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "attachments",
+  "focusNewTab": true,
+  "defaultViewMode": "preview",
+  "spellcheck": false,
+  "readableLineLength": false,
+  "showLineNumber": false
+}

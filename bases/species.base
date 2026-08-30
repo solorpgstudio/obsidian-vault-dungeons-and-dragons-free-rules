@@ -1,0 +1,29 @@
+filters:
+  and:
+    - file.folder == "notes/species"
+    - base == "species"
+views:
+  - type: table
+    name: All Species
+    groupBy:
+      property: source long
+      direction: ASC
+    order:
+      - file.name
+      - name
+      - lineage
+      - size
+      - speed
+      - darkvision
+      - type
+      - source
+      - source long
+    sort:
+      - property: Source
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 220
+      note.lineage: 220
+      note.darkvision: 180

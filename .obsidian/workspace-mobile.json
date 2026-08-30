@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "a4cf11a8160f93f0",
+    "type": "split",
+    "children": [
+      {
+        "id": "5edd234223daf4ff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "64beaf848eb7bc5d",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "bases/spells.base",
+                "viewName": "All Spells"
+              },
+              "icon": "lucide-table",
+              "title": "spells"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3d18e6aae3b4691f",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "427c4bcd1b52ef21",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Explorateur de fichiers"
+        }
+      },
+      {
+        "id": "e66b913551110d49",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "0c8db21d6a0458bc",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "3289fef81bccf395",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "All properties"
+        }
+      },
+      {
+        "id": "0b27f828719872cd",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "1568443b3af46dd0",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "575c4a0273bdc34b",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Notes/Great Old One Patron.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "f35e4a99bacdda12",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "notes/spells/Arms of Hadar.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      },
+      {
+        "id": "a5323b3eaef5d8ff",
+        "type": "leaf",
+        "state": {
+          "type": "ttrpg-detect-roll-history",
+          "state": {},
+          "icon": "dice",
+          "title": "Roll history"
+        }
+      }
+    ],
+    "currentTab": 2
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer une nouvelle toile": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false,
+      "rpg-detect-dice-roll:Open roll history": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "64beaf848eb7bc5d",
+  "lastOpenFiles": [
+    "notes/spells/Animal Friendship.md",
+    "notes/rules/Charmed.md",
+    "bases/spells.base",
+    "notes/spells/Alarm.md",
+    "notes/spells/Arms of Hadar.md",
+    "notes/monsters/aboleth.md",
+    "notes/monsters/aarakocra.md",
+    "notes/monsters/aarakocra skirmisher.md",
+    "notes/monsters/aarakocra aeromancer.md",
+    "Bases/Class and Subclass.base",
+    "Notes/War Domain.md",
+    "Notes/Path of the Berserker.md",
+    "Bases/Campaigns.base",
+    "Notes/Curses.md",
+    "Notes/Remove Curse.md",
+    "Notes/Demon Armor.md",
+    "Bases/Magic Items.base",
+    "Notes/Raise Dead.md",
+    "Notes/Cauldron of Rebirth.md",
+    "Notes/Bag of Holding.md",
+    "Notes/Bag of Devouring.md",
+    "Notes/Barbarian.md",
+    "Notes/Path of the Zealot.md",
+    "Notes/Circle of the Stars.md",
+    "Attachments/class and subclass/druid_circle_of_the_stars.jpg",
+    "Notes/Circle of the Moon.md",
+    "Attachments/class and subclass/druid_circle_of_the_moon.jpg",
+    "Notes/Circle of the Sea.md",
+    "Attachments/class and subclass/druid_circle_of_the_sea.jpg",
+    "Notes/Great Old One Patron.md",
+    "Attachments/class and subclass/warlock_great_old_one_patron.jpg",
+    "Notes/Fabula Ultima.md",
+    "Bases/Games.base",
+    "Notes/2d6 Dungeons - Tables Codex.md",
+    "Notes/2d6 Realms.md",
+    "Clipping",
+    "CoreRules-2.0.pdf",
+    "Bases/solorpgstudio.base",
+    "Bases/Board Game.base",
+    "Bases/TTRPG.base"
+  ]
+}

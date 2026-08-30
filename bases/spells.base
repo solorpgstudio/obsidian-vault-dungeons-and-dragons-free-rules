@@ -1,0 +1,46 @@
+filters:
+  and:
+    - base == "spells"
+    - file.folder == "notes/spells"
+properties:
+  note.Damage:
+    displayName: Damage Type
+views:
+  - type: table
+    name: All Spells
+    groupBy:
+      property: source long
+      direction: ASC
+    order:
+      - file.name
+      - Level
+      - Duration
+      - Casting Time
+      - Concentration
+      - Range
+      - Area
+      - Area Shape
+      - Dice
+      - Save
+      - Damage
+      - Effect
+      - Components
+      - Material
+      - School
+      - Class Availability
+      - Source
+      - source long
+    sort:
+      - property: Level
+        direction: ASC
+      - property: file.name
+        direction: ASC
+      - property: Duration
+        direction: ASC
+    columnSize:
+      note.Damage: 126
+      note.Effect: 130
+      note.Components: 237
+      note.Material: 190
+      note.School: 131
+      note.Class Availability: 544
